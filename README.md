@@ -57,11 +57,12 @@ The models were evaluated using Mean Absolute Error (MAE), Mean Squared Error (M
 Linear Regression was selected as the final model because it achieved the lowest MAE and RMSE and the highest R² score among the evaluated models.
 
 ## Project Files
-- `Student_Performance_Prediction.ipynb` – Jupyter Notebook containing the complete implementation.
-- `StudentPerformanceFactors.csv` – Dataset used for model development.
-- `student_performance_model.pkl` – Saved trained machine learning model.
+- `Student_Performance_Prediction.ipynb` – Jupyter Notebook containing the complete project workflow.
+- `StudentPerformanceFactors.csv` – Dataset used for analysis and model training.
+- `student_performance_model.pkl` – Trained Linear Regression model.
 - `student_preprocessor.pkl` – Saved preprocessing object.
-- `Student_Performance_Prediction_Project_Report.docx` – Project documentation.
+- `Student_Performance_Prediction_Project_Report.docx` – Detailed project report.
+- `Student_Performance_Prediction_Presentation.pptx` – Final project presentation covering the workflow, analysis, model evaluation, and results.
 
 ## Conclusion
 The project demonstrates how machine learning regression techniques can be used to analyze student-related factors and predict examination scores. Among the evaluated models, Linear Regression provided the best performance on the test dataset.
